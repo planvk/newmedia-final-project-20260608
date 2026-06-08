@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>看见升温：气候风险与低碳转型数据可视化</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#hero">看见升温</a>
+    <nav aria-label="页面导航">
+      <a href="#risk">风险</a>
+      <a href="#carbon">排放</a>
+      <a href="#transition">转型</a>
+      <a href="#action">行动</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-media" role="img" aria-label="城市住宅与低碳生活场景"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="kicker">New Media Data Product</p>
+        <h1>看见升温</h1>
+        <p class="lead">把气候风险、碳排放与低碳转型放进同一条数据叙事里，回答一个更接近生活的问题：热正在靠近，我们的能源系统正在怎样回应？</p>
+        <div class="hero-actions">
+          <a class="primary" href="#risk">进入作品</a>
+          <a class="secondary" href="#method">查看数据来源</a>
+        </div>
+      </div>
+      <div class="metric-strip" id="metricStrip"></div>
+    </section>
+
+    <section class="intro band">
+      <div class="section-head">
+        <span>作品定位</span>
+        <h2>一件面向社交传播的气候数据新闻网站</h2>
+      </div>
+      <div class="intro-grid">
+        <p>作品不是做一份“气候科普百科”，而是用连续数据建立传播链路：先让用户看到升温趋势，再理解排放结构，最后把转型信号转化为可传播的行动建议。</p>
+        <p>页面采用图文滚动叙事与交互式图表组合，适合在课堂汇报、网页发布、公众号嵌入或二维码预览场景中展示。</p>
+      </div>
+    </section>
+
+    <section class="band" id="risk">
+      <div class="section-head">
+        <span>Part 01</span>
+        <h2>热不是新闻标题，而是长期曲线</h2>
+        <p>温度异常数据让“气候变化”从抽象概念变成可被观察的时间序列。</p>
+      </div>
+      <div class="chart-grid">
+        <article class="chart-card wide">
+          <div class="chart-copy">
+            <span>Chart 01</span>
+            <h3>全球温度异常：长期趋势持续抬升</h3>
+          </div>
+          <div class="chart" id="tempTrend"></div>
+        </article>
+        <article class="chart-card">
+          <div class="chart-copy">
+            <span>Chart 02</span>
+            <h3>最热年份几乎集中在最近十余年</h3>
+          </div>
+          <div class="chart" id="hottestYears"></div>
+        </article>
+        <article class="image-panel">
+          <img src="./assets/city-heat.jpg" alt="城市生活空间图片素材" />
+          <div>
+            <span>传播切口</span>
+            <p>用“热感”作为入口，比直接谈排放更容易激发用户停留与转发。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band alt" id="carbon">
+      <div class="section-head">
+        <span>Part 02</span>
+        <h2>排放总量决定压力，人均指标解释差异</h2>
+        <p>同一组碳排放数据，换一个尺度，能看到不同层面的责任、阶段与结构。</p>
+      </div>
+      <div class="chart-grid three">
+        <article class="chart-card wide">
+          <div class="chart-copy">
+            <span>Chart 03</span>
+            <h3>全球 CO2 排放总量的长期攀升</h3>
+          </div>
+          <div class="chart" id="globalCo2Trend"></div>
+        </article>
+        <article class="chart-card">
+          <div class="chart-copy">
+            <span>Chart 04</span>
+            <h3>最新年份主要排放经济体排名</h3>
+          </div>
+          <div class="chart" id="topEmitters"></div>
+        </article>
+        <article class="chart-card">
+          <div class="chart-copy">
+            <span>Chart 05</span>
+            <h3>人均排放对比：总量之外的另一种视角</h3>
+          </div>
+          <div class="chart" id="perCapita"></div>
+        </article>
+        <article class="chart-card wide">
+          <div class="chart-copy">
+            <span>Chart 06</span>
+            <h3>中国 CO2 排放：工业化曲线与平台压力</h3>
+          </div>
+          <div class="chart" id="chinaCo2Trend"></div>
+        </article>
+        <article class="chart-card wide">
+          <div class="chart-copy">
+            <span>Chart 07</span>
+            <h3>中国排放来源拆解：煤炭仍是关键变量</h3>
+          </div>
+          <div class="chart" id="chinaFuel"></div>
+        </article>
+        <article class="chart-card">
+          <div class="chart-copy">
+            <span>Chart 08</span>
+            <h3>全球份额：主要经济体的排放重心变化</h3>
+          </div>
+          <div class="chart" id="shareGlobal"></div>
+        </article>
+        <article class="chart-card">
+          <div class="chart-copy">
+            <span>Chart 09</span>
+            <h3>单位 GDP 排放强度：增长质量的线索</h3>
+          </div>
+          <div class="chart" id="co2PerGdp"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" id="transition">
+      <div class="section-head">
+        <span>Part 03</span>
+        <h2>转型不是一张海报，而是一组结构变化</h2>
+        <p>如果排放是问题的压力面，能源结构就是回答问题的工程面。</p>
+      </div>
+      <div class="chart-grid">
+        <article class="image-panel tall">
+          <img src="./assets/renewable-grid.jpg" alt="光伏板图片素材" />
+          <div>
+            <span>视觉素材</span>
+            <p>光伏、城市空间与深色信息层叠，形成更适合新媒体传播的气质。</p>
+          </div>
+        </article>
+        <article class="chart-card wide">
+          <div class="chart-copy">
+            <span>Chart 10</span>
+            <h3>可再生能源占一次能源比重</h3>
+          </div>
+          <div class="chart" id="renewableShare"></div>
+        </article>
+        <article class="chart-card wide">
+          <div class="chart-copy">
+            <span>Chart 11</span>
+            <h3>中国电力结构：煤电与低碳电力并行变化</h3>
+          </div>
+          <div class="chart" id="chinaElecMix"></div>
+        </article>
+        <article class="chart-card">
+          <div class="chart-copy">
+            <span>Chart 12</span>
+            <h3>中国风电与太阳能发电增长</h3>
+          </div>
+          <div class="chart" id="windSolar"></div>
+        </article>
+        <article class="chart-card">
+          <div class="chart-copy">
+            <span>Chart 13</span>
+            <h3>低碳电力占比：国家与地区对照</h3>
+          </div>
+          <div class="chart" id="lowCarbonShare"></div>
+        </article>
+        <article class="chart-card wide">
+          <div class="chart-copy">
+            <span>Chart 14</span>
+            <h3>全球能源结构：化石能源仍占主导</h3>
+          </div>
+          <div class="chart" id="worldEnergyMix"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band alt" id="action">
+      <div class="section-head">
+        <span>Part 04</span>
+        <h2>把数据结论转化为传播建议</h2>
+      </div>
+      <div class="action-grid" id="insights"></div>
+    </section>
+
+    <section class="method band" id="method">
+      <div class="section-head">
+        <span>Method</span>
+        <h2>数据来源与制作说明</h2>
+      </div>
+      <div class="method-body">
+        <p>数据来自 Our World in Data 的 CO2 与温室气体、能源数据集、年度温度异常数据。原始 CSV 经本地脚本清洗后生成轻量化图表数据，网站使用 ECharts 进行交互式可视化呈现。</p>
+        <ul id="sources"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>《新媒体数据分析与应用》期末数据作品 | Interactive data news website</p>
+  </footer>
+
+  <script src="./assets/echarts.min.js"></script>
+  <script src="./data/charts.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
